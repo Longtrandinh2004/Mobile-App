@@ -6,7 +6,6 @@ export default function AboutScreen() {
 
     return (
         <View style={styles.container}>
-            {/* <Text>Edit src/app/index.tsx to edit this screen.</Text>*/}
             <Text style={styles.text}>About Screen</Text>
         </View>
     );

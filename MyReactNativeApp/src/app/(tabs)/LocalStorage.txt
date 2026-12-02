@@ -1,0 +1,16 @@
+{/* <Text>Edit src/app/index.tsx to edit this screen.</Text>*/}
+    {/* Button trong react native ko thể nhập nội dung trực tiếp như html 
+      Phải thông qua title
+      */}
+      <Button title="Click button"
+        onPress={() => {
+          console.log("Hello World");
+          setMessage("Button has been clicked");
+        }}
+      ></Button>
+      <Text style={styles.text}>{message}</Text>
+      {/** 
+      <Link href={"/about"} style={styles.button}>
+        Go to about page
+      </Link>
+      */ }
