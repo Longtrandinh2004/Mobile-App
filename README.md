@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 3IN1 – Mobile App
 
 **3IN1** is an Expo (React Native) application that brings three everyday needs—**reading news**, **watching videos**, and **listening to music**—into a single app powered by web platforms (BBC News, YouTube, Spotify, and more).
@@ -169,3 +170,6 @@ Mobile-App/
 - **Login / Sign up doesn't create a real account yet:** Expected for Phase 1. Form validation works locally; backend integration is scheduled in Phase 2–3.
 - **Route types feel out of date after adding a file under `src/app/`:** Restart `npx expo start` so Expo Router regenerates `.expo/types/router.d.ts`.
 - **UI overflow or clipping on small screens:** Refer to `.agents/skills/fix-rn-overflow/SKILL.md`.
+=======
+
+>>>>>>> 4ad806ca0ba63cd572bccef740a1f5d2d3940440
